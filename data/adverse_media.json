@@ -1,0 +1,32 @@
+[
+  {
+    "id": "NEWS-001",
+    "date": "2022-06-14",
+    "source": "SYNTHETIC Toronto Ledger",
+    "headline": "Bradley Mitchell among five charged in money mule investigation",
+    "body": "Police allege Bradley Mitchell, 26, of BC, opened accounts used to move proceeds of online fraud.",
+    "entities": [
+      "MITCHELL, Bradley"
+    ]
+  },
+  {
+    "id": "NEWS-002",
+    "date": "2021-11-02",
+    "source": "SYNTHETIC Prairie Post",
+    "headline": "Local baker Bradley Mitchell wins community award",
+    "body": "Bradley Mitchell, 67, has run a bakery in Brandon, MB for 30 years.",
+    "entities": [
+      "MITCHELL, Bradley"
+    ]
+  },
+  {
+    "id": "NEWS-003",
+    "date": "2022-03-09",
+    "source": "SYNTHETIC Harbour Times",
+    "headline": "North Shore Maritime Trading named in shipping fraud probe",
+    "body": "Investigators say the firm used shell companies and front accounts to route payments for a listed maritime trader.",
+    "entities": [
+      "NORTH SHORE MARITIME TRADING LTD"
+    ]
+  }
+]

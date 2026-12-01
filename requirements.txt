@@ -1,0 +1,17 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+rapidfuzz>=3.6
+faker>=25
+pydantic>=2.6
+langchain>=1.0
+langchain-core>=1.0
+langchain-openai>=1.0
+langgraph>=1.0
+langchain-mcp-adapters>=0.1
+mcp>=1.10
+pytest>=8
+# optional
+# langchain-anthropic   (AML_MODEL=anthropic:...)
+# langchain-ollama      (AML_MODEL=ollama:...)
+# mlflow>=3             (tracing and experiment tracking, Topic 6)

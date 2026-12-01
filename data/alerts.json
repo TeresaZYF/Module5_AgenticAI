@@ -1,0 +1,534 @@
+[
+  {
+    "alert_id": "AL-D94A90BCDB",
+    "rule": "STRUCTURING",
+    "account_key": "11405|78567C805",
+    "window_start": "2022-09-08 20:00:00",
+    "window_end": "2022-09-09 06:00:00",
+    "total_cad": 27326.19,
+    "txn_count": 3,
+    "txn_ids": [
+      15718,
+      16139,
+      16571
+    ],
+    "counterparties": [
+      "32108|090BDE900"
+    ]
+  },
+  {
+    "alert_id": "AL-966628F25F",
+    "rule": "STRUCTURING",
+    "account_key": "30505|7327375BF",
+    "window_start": "2022-09-04 20:00:00",
+    "window_end": "2022-09-05 06:00:00",
+    "total_cad": 28148.35,
+    "txn_count": 3,
+    "txn_ids": [
+      7600,
+      8020,
+      8442
+    ],
+    "counterparties": [
+      "28667|153C9FE59"
+    ]
+  },
+  {
+    "alert_id": "AL-CB4DE66FB4",
+    "rule": "STRUCTURING",
+    "account_key": "96540|1A0D4DE3D",
+    "window_start": "2022-09-09 20:00:00",
+    "window_end": "2022-09-10 06:00:00",
+    "total_cad": 29294.94,
+    "txn_count": 3,
+    "txn_ids": [
+      17718,
+      18147,
+      18569
+    ],
+    "counterparties": [
+      "30505|777097749"
+    ]
+  },
+  {
+    "alert_id": "AL-171E8DA5C4",
+    "rule": "FAN_IN",
+    "account_key": "00861|92138AFE0",
+    "window_start": "2022-09-05 11:18:00",
+    "window_end": "2022-09-06 09:22:00",
+    "total_cad": 20826.13,
+    "txn_count": 8,
+    "txn_ids": [
+      8895,
+      9245,
+      10088,
+      10117,
+      10162,
+      10330,
+      10477,
+      10829
+    ],
+    "counterparties": [
+      "03288|5CE177B4E",
+      "03915|EB1D81887",
+      "71436|8E980F808",
+      "85191|FCE610199",
+      "88706|0610461E3",
+      "88706|4238B05B7",
+      "93860|DB5CBE3F5",
+      "97090|AA0411612"
+    ]
+  },
+  {
+    "alert_id": "AL-B23AEFA6B2",
+    "rule": "FAN_IN",
+    "account_key": "03488|D8AC35AC4",
+    "window_start": "2022-09-07 03:00:00",
+    "window_end": "2022-09-07 07:56:00",
+    "total_cad": 78160.98,
+    "txn_count": 9,
+    "txn_ids": [
+      12296,
+      12352,
+      12409,
+      12460,
+      12511,
+      12563,
+      12610,
+      12658,
+      12709
+    ],
+    "counterparties": [
+      "00861|149E1CD13",
+      "00861|531D4EE09",
+      "00861|E4CA415EA",
+      "30505|3EA11905B",
+      "30505|4A9320094",
+      "54997|31B4DA0FE",
+      "71436|BF166CDCF",
+      "77246|A09A9D1C1",
+      "97090|D508850D3"
+    ]
+  },
+  {
+    "alert_id": "AL-302B33A8B5",
+    "rule": "FAN_IN",
+    "account_key": "26072|D550C2FE9",
+    "window_start": "2022-09-09 00:55:00",
+    "window_end": "2022-09-09 23:56:00",
+    "total_cad": 6587.59,
+    "txn_count": 8,
+    "txn_ids": [
+      16133,
+      16177,
+      16308,
+      17339,
+      17413,
+      17779,
+      17798,
+      18049
+    ],
+    "counterparties": [
+      "03288|06FAC1673",
+      "03488|E702753A1",
+      "03488|EA2B5B498",
+      "28903|37B3A4E3E",
+      "32108|9A6FD0CB1",
+      "55402|9FF9AB5C2",
+      "85191|845A08539",
+      "91934|EAE5EC365"
+    ]
+  },
+  {
+    "alert_id": "AL-4029DE29BC",
+    "rule": "FAN_IN",
+    "account_key": "71436|A1238D630",
+    "window_start": "2022-09-04 06:00:00",
+    "window_end": "2022-09-04 18:02:00",
+    "total_cad": 69067.1,
+    "txn_count": 10,
+    "txn_ids": [
+      6385,
+      6436,
+      6485,
+      6538,
+      6584,
+      6634,
+      6695,
+      6744,
+      6804,
+      7409
+    ],
+    "counterparties": [
+      "03915|09384EC2B",
+      "12290|E6A7D5D96",
+      "13444|6E2AA7A5D",
+      "55312|30ED2EC9D",
+      "55402|C48F1096D",
+      "73573|CA4BBF962",
+      "85191|D3B6DCA0D",
+      "91516|C48F091F0",
+      "96540|B3F22FAF8",
+      "99468|D0A8BB5B4"
+    ]
+  },
+  {
+    "alert_id": "AL-15AF114154",
+    "rule": "FAN_IN",
+    "account_key": "73573|FE5508EA2",
+    "window_start": "2022-09-02 01:27:00",
+    "window_end": "2022-09-03 00:48:00",
+    "total_cad": 19001.12,
+    "txn_count": 8,
+    "txn_ids": [
+      2171,
+      2420,
+      3353,
+      3381,
+      3487,
+      3593,
+      3896,
+      4039
+    ],
+    "counterparties": [
+      "12290|EB1A8B71F",
+      "26072|CF780EF2F",
+      "29266|9C5811D2D",
+      "66247|1A5E15B55",
+      "71492|16CD5E859",
+      "71492|175366B9F",
+      "83820|03E9AEC86",
+      "97090|37CD0129D"
+    ]
+  },
+  {
+    "alert_id": "AL-4B0E4EDB03",
+    "rule": "FAN_IN",
+    "account_key": "83820|768949B8D",
+    "window_start": "2022-09-07 12:00:00",
+    "window_end": "2022-09-07 21:52:00",
+    "total_cad": 68987.61,
+    "txn_count": 10,
+    "txn_ids": [
+      13054,
+      13111,
+      13163,
+      13208,
+      13251,
+      13294,
+      13349,
+      13402,
+      13450,
+      13855
+    ],
+    "counterparties": [
+      "00861|554AEBD1B",
+      "14602|EDB52CA58",
+      "20936|5B06B0F0C",
+      "20936|AFFB8102D",
+      "28903|327A0C3D7",
+      "28903|75129950D",
+      "29266|A8ED6AD5E",
+      "36473|42067BDAC",
+      "99468|5B89BDF7F",
+      "99468|76160A6B4"
+    ]
+  },
+  {
+    "alert_id": "AL-4906BEF83A",
+    "rule": "FAN_IN",
+    "account_key": "88706|A86341718",
+    "window_start": "2022-09-01 17:56:00",
+    "window_end": "2022-09-02 10:02:00",
+    "total_cad": 8610.92,
+    "txn_count": 8,
+    "txn_ids": [
+      1540,
+      1732,
+      1814,
+      2441,
+      2535,
+      2595,
+      2823,
+      2872
+    ],
+    "counterparties": [
+      "03488|393CD59BF",
+      "03488|4E1887EAF",
+      "03488|A1BBC91F7",
+      "04175|781627CF1",
+      "13444|B6147ADEB",
+      "18299|6585D3F86",
+      "55312|7464C04AF",
+      "88706|570AA5B0D"
+    ]
+  },
+  {
+    "alert_id": "AL-CB81654763",
+    "rule": "FAN_OUT",
+    "account_key": "03915|CC5CE099C",
+    "window_start": "2022-09-04 09:00:00",
+    "window_end": "2022-09-04 13:47:00",
+    "total_cad": 65560.86,
+    "txn_count": 8,
+    "txn_ids": [
+      6630,
+      6693,
+      6753,
+      6815,
+      6868,
+      6935,
+      6991,
+      7048
+    ],
+    "counterparties": [
+      "00861|F06E3F949",
+      "11405|E0A3217D2",
+      "29266|3423CAD9D",
+      "54997|65D2D904F",
+      "71492|5493E904D",
+      "78917|A39669FA7",
+      "91516|E1B780EDE",
+      "91934|C3E6DD58B"
+    ]
+  },
+  {
+    "alert_id": "AL-375EE191BE",
+    "rule": "FAN_OUT",
+    "account_key": "58888|8D40AC5E9",
+    "window_start": "2022-09-07 10:10:00",
+    "window_end": "2022-09-08 09:47:00",
+    "total_cad": 69325.93,
+    "txn_count": 10,
+    "txn_ids": [
+      12897,
+      14407,
+      14473,
+      14522,
+      14572,
+      14635,
+      14703,
+      14754,
+      14806,
+      14862
+    ],
+    "counterparties": [
+      "03488|EB39E4DF2",
+      "12290|97EB162F1",
+      "14602|C5B6A8102",
+      "28667|D28B2BF21",
+      "30505|BA075E927",
+      "36058|9EAD08C89",
+      "36473|2C40DB9B4",
+      "55312|6536D47D7",
+      "55402|7EBA742D2",
+      "99468|5B89BDF7F"
+    ]
+  },
+  {
+    "alert_id": "AL-E65B4D94EE",
+    "rule": "FAN_OUT",
+    "account_key": "91516|54FFCA6B1",
+    "window_start": "2022-09-04 13:08:00",
+    "window_end": "2022-09-05 12:47:00",
+    "total_cad": 69304.26,
+    "txn_count": 14,
+    "txn_ids": [
+      6995,
+      7338,
+      7379,
+      7602,
+      7668,
+      8425,
+      8639,
+      8690,
+      8734,
+      8804,
+      8861,
+      8905,
+      8946,
+      9001
+    ],
+    "counterparties": [
+      "00861|5986F9025",
+      "00861|70964FBBF",
+      "03488|EA2B5B498",
+      "03915|A9FD34579",
+      "12290|CC696F5E6",
+      "13444|34187222B",
+      "14602|B2DEA9493",
+      "14602|E7F7F6C0A",
+      "32108|B15ED6269",
+      "66247|02227219F",
+      "71436|B90CE77E9",
+      "71436|BF166CDCF",
+      "93860|F5FDCABBF",
+      "97090|04D6168BD"
+    ]
+  },
+  {
+    "alert_id": "AL-0AB1B89C85",
+    "rule": "FAN_OUT",
+    "account_key": "99468|9084A6780",
+    "window_start": "2022-09-03 21:56:00",
+    "window_end": "2022-09-04 17:11:00",
+    "total_cad": 10768.83,
+    "txn_count": 8,
+    "txn_ids": [
+      5738,
+      5933,
+      6128,
+      6170,
+      6606,
+      6616,
+      7321,
+      7340
+    ],
+    "counterparties": [
+      "00861|58FCA7B6A",
+      "20936|CA9434AA0",
+      "28903|249F1137D",
+      "85191|D22BD3388",
+      "91516|2DF8F4197",
+      "91934|6504E2687",
+      "96540|143B409EF",
+      "96540|FCA5E151B"
+    ]
+  },
+  {
+    "alert_id": "AL-2F05121893",
+    "rule": "PASS_THROUGH",
+    "account_key": "13444|58950DDD6",
+    "window_start": "2022-09-07 00:00:00",
+    "window_end": "2022-09-07 06:00:00",
+    "total_cad": 99385.32,
+    "txn_count": 2,
+    "txn_ids": [
+      12033,
+      12557
+    ],
+    "counterparties": [
+      "13444|58950DDD6",
+      "97090|D508850D3"
+    ]
+  },
+  {
+    "alert_id": "AL-D6ABC063D1",
+    "rule": "PASS_THROUGH",
+    "account_key": "32108|3DAF61A26",
+    "window_start": "2022-09-08 18:00:00",
+    "window_end": "2022-09-09 00:00:00",
+    "total_cad": 49317.25,
+    "txn_count": 2,
+    "txn_ids": [
+      15531,
+      16056
+    ],
+    "counterparties": [
+      "32108|3DAF61A26",
+      "85191|D3B6DCA0D"
+    ]
+  },
+  {
+    "alert_id": "AL-D6971F2C1A",
+    "rule": "PASS_THROUGH",
+    "account_key": "32108|83F87DFC2",
+    "window_start": "2022-09-02 20:08:00",
+    "window_end": "2022-09-02 22:17:00",
+    "total_cad": 23697.93,
+    "txn_count": 2,
+    "txn_ids": [
+      3668,
+      3829
+    ],
+    "counterparties": [
+      "32108|83F87DFC2",
+      "66247|A341EF40B"
+    ]
+  },
+  {
+    "alert_id": "AL-D0421C2FFC",
+    "rule": "PASS_THROUGH",
+    "account_key": "55402|C39C6A1CA",
+    "window_start": "2022-09-05 17:17:00",
+    "window_end": "2022-09-05 23:19:00",
+    "total_cad": 38001.68,
+    "txn_count": 2,
+    "txn_ids": [
+      9393,
+      9940
+    ],
+    "counterparties": [
+      "55312|9E0C53CB8",
+      "55402|C39C6A1CA"
+    ]
+  },
+  {
+    "alert_id": "AL-2D248E8175",
+    "rule": "PASS_THROUGH",
+    "account_key": "71436|D6F81CF4F",
+    "window_start": "2022-09-08 00:00:00",
+    "window_end": "2022-09-08 06:00:00",
+    "total_cad": 52398.71,
+    "txn_count": 2,
+    "txn_ids": [
+      14034,
+      14546
+    ],
+    "counterparties": [
+      "00861|9F2D2393F",
+      "71436|D6F81CF4F"
+    ]
+  },
+  {
+    "alert_id": "AL-5188DE6DBB",
+    "rule": "PASS_THROUGH",
+    "account_key": "73573|1602A4E57",
+    "window_start": "2022-09-08 12:00:00",
+    "window_end": "2022-09-08 18:00:00",
+    "total_cad": 50323.72,
+    "txn_count": 2,
+    "txn_ids": [
+      15035,
+      15531
+    ],
+    "counterparties": [
+      "32108|3DAF61A26",
+      "73573|1602A4E57"
+    ]
+  },
+  {
+    "alert_id": "AL-5F6583E671",
+    "rule": "PASS_THROUGH",
+    "account_key": "73573|1FE9936A3",
+    "window_start": "2022-09-07 18:00:00",
+    "window_end": "2022-09-08 00:00:00",
+    "total_cad": 93540.67,
+    "txn_count": 2,
+    "txn_ids": [
+      13544,
+      14035
+    ],
+    "counterparties": [
+      "03915|7AB4220A7",
+      "73573|1FE9936A3"
+    ]
+  },
+  {
+    "alert_id": "AL-7CF49F6479",
+    "rule": "PASS_THROUGH",
+    "account_key": "97090|D508850D3",
+    "window_start": "2022-09-07 06:00:00",
+    "window_end": "2022-09-07 12:00:00",
+    "total_cad": 97397.62,
+    "txn_count": 2,
+    "txn_ids": [
+      12557,
+      13055
+    ],
+    "counterparties": [
+      "66247|11A2A73ED",
+      "97090|D508850D3"
+    ]
+  }
+]

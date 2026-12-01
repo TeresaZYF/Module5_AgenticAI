@@ -1,0 +1,6 @@
+list_id,entity_type,name,date_of_birth,schedule
+"SANC-001","individual","VOLKOV, Dmitri Aleksandrovich","1971-03-14","Schedule 1"
+"SANC-002","entity","NORTHSHORE MARITIME TRADING LLC","","Schedule 1"
+"SANC-003","individual","AL-RASHIDI, Karim","1968-11-02","Schedule 1"
+"SANC-004","individual","CHEN, Wei","1959-06-30","Schedule 2"
+"SANC-005","entity","BLUE LOTUS IMPORT EXPORT CO","","Schedule 1"
